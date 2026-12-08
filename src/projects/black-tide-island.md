@@ -3,7 +3,7 @@ title: "Black Tide Island"
 category: "Poster"
 cover: "/assets/images/projects/black-tide-island.jpg"
 thumb: "/assets/images/projects/thumbs/black-tide-island.jpg"
-order: 6
+order: 7
 hero: "/assets/images/projects/black-tide-island/01.jpg"
 gallery:
   - image: "/assets/images/projects/black-tide-island/02.jpg"

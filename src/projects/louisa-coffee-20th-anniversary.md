@@ -3,6 +3,7 @@ title: "Louisa Coffee 20th Anniversary"
 client: "Louisa Coffee 路易莎咖啡"
 category: "Key Visual"
 cover: "/assets/images/projects/louisa-coffee-20th-anniversary.jpg"
+thumb: "/assets/images/projects/thumbs/louisa-coffee-20th-anniversary.jpg"
 order: 3
 hero: "/assets/images/projects/louisa-coffee-20th-anniversary/01.jpg"
 brief: "從台灣出發，路易莎一杯一杯地成為城市日常的一部分。二十年來，品牌持續拓展海外市場，也不斷嘗試新的餐飲體驗。\n\n20 週年的主視覺以「勇敢前行，不忘初心」為主題：「一片延伸到地平線的沙丘，是走了二十年的路。」\n\n沙漠的沙與研磨的咖啡粉，有著相近的顏色、顆粒與質地，於是讓兩者融成同一片風景。溫暖的金色光線延續路易莎熟悉的咖啡色調，把冒險的心與對初衷的堅持，放在同一個畫面裡。\n\n一直往前走，也一直記得對咖啡的熱情。二十年，一杯咖啡；往前的路上，熱情不變。"
