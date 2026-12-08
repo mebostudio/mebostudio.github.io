@@ -8,7 +8,7 @@
     "希望每一個來到這裡的品牌，都能帶著更清晰的方向、更完整的樣貌，從這座港灣再次出航，前往更遠的地方。"
   ],
   "founder_name": "Mebo",
-  "founder_role": "Founder / Creative Director",
+  "founder_role": "Creative Director",
   "founder_text": [
     "以視覺設計與創意統籌為核心，工作橫跨品牌識別、Art Direction、Campaign Visual 與內容企劃。",
     "過去參與過品牌、音樂、影視與文化相關專案，從一開始專注在畫面，到現在更常參與前期的概念梳理、創意方向與整體視覺規劃。比起先決定「要做什麼」，我更在意每個專案真正想說的是什麼，以及什麼樣的方式最適合它。",
@@ -18,19 +18,25 @@
     {
       "year": "2026",
       "role": "Key Visual",
+      "text": "WEMO：媽你又來了",
+      "link": ""
+    },
+    {
+      "year": "2026",
+      "role": "AI Art Design",
+      "text": "國泰世華：CUBE信用卡秋日遊，驚喜登場！",
+      "link": ""
+    },
+    {
+      "year": "2026",
+      "role": "Key Visual",
       "text": "Louisa Coffee 20 週年主視覺",
       "link": "/projects/louisa-coffee-20th-anniversary/"
     },
     {
       "year": "2026",
-      "role": "Co-founder",
-      "text": "fromapartment",
-      "link": "https://fromapartment.com/"
-    },
-    {
-      "year": "2026",
-      "role": "Art Direction",
-      "text": "國泰世華「CUBE 日本賞再出發！」AI 美術設計",
+      "role": "AI Art Design",
+      "text": "國泰世華：CUBE 日本賞再出發！",
       "link": ""
     },
     {
@@ -59,21 +65,39 @@
     },
     {
       "year": "2025",
-      "role": "Brand Identity",
-      "text": "The Aveum（台星玻璃）— with Ee Branding Studio",
-      "link": "/projects/the-aveum/"
-    },
-    {
-      "year": "2025",
-      "role": "Visual Direction",
-      "text": "百分之一相對論 節目視覺統籌設計",
+      "role": "Show Packaging",
+      "text": "《百分之一相對論》綜藝節目 — 節目視覺包裝、海報設計",
       "link": ""
     },
     {
-      "year": "2021",
-      "role": "Co-founder",
-      "text": "美感研究所",
-      "link": "https://www.instagram.com/artschooool/"
+      "year": "2025",
+      "role": "Editorial",
+      "text": "台北流行音樂中心《北流雲取樣機節奏與聲音設計指南》— 書籍設計、校園巡迴主視覺",
+      "link": ""
+    },
+    {
+      "year": "2025",
+      "role": "Show Packaging",
+      "text": "金曲共創實境秀 — 節目視覺包裝設計",
+      "link": ""
+    },
+    {
+      "year": "2025",
+      "role": "Key Visual",
+      "text": "Rocket 華語電影加速計劃（文策院）— 主視覺設計",
+      "link": ""
+    },
+    {
+      "year": "2023",
+      "role": "Logo",
+      "text": "走音獎｜顏社 KAO!INC — Logo 設計",
+      "link": ""
+    },
+    {
+      "year": "2023",
+      "role": "Education",
+      "text": "Adobe 官方 PS InApp 內建課程 & YouTube — 設計課程教學",
+      "link": ""
     }
   ],
   "domain": [
