@@ -1,0 +1,30 @@
+---
+layout: layouts/portfolio.njk
+title: Services
+permalink: /services/
+services:
+  - name: ART DIRECTION
+    items: [Creative Direction, Visual Concepts, Campaign Art Direction]
+  - name: BRAND IDENTITY
+    items: [Brand Identity, Logo Design, Visual Systems]
+  - name: GRAPHIC DESIGN
+    items: [Poster Design, Editorial Design, Print & Digital Design]
+  - name: VISUAL PRODUCTION
+    items: [Photography, Film Production, Visual Content]
+---
+<div class="p-col p-fi">
+<h1 class="p-svc-h">SERVICES</h1>
+<ol class="p-svc">
+{%- for s in services %}
+<li class="p-rv" style="transition-delay: {{ (loop.index0 * 0.12) | round(2) }}s">
+<span class="no">{{ loop.index | pad2 }} —</span>
+<h2>{{ s.name }}</h2>
+<ul>{% for it in s.items %}<li>{{ it }}</li>{% endfor %}</ul>
+</li>
+{%- endfor %}
+</ol>
+</div>
+<section class="p-cta p-rv" aria-label="Contact">
+<p>HAVE A PROJECT IN MIND?</p>
+<a class="p-box" href="/contact/">GET IN TOUCH ↗</a>
+</section>
