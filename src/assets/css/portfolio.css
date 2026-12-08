@@ -1,0 +1,83 @@
+/* MEBO — personal portfolio (v7). Light grey-blue ground, navy type, purple hover. */
+:root{--bg:#F3F6F7;--ink:#00318E;--hover:#C38AF5;--rule:#C9D2D8;--pad:clamp(20px,3.7vw,55px);--sans:"Helvetica Neue",Helvetica,"Noto Sans TC",sans-serif;--tc:"Noto Sans TC","Helvetica Neue",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body.p-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:13px;line-height:2;letter-spacing:.1em;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--ink);text-decoration:none;transition:color .3s}
+a:hover,a:focus-visible{color:var(--hover)}
+img{max-width:100%}
+.p-skip{position:absolute;left:-9999px}.p-skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:10}
+
+/* header */
+.p-hd{padding:56px var(--pad) 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px}
+.p-logo{display:flex;align-items:center;gap:22px}
+.p-logo-mark{display:block;height:28px;width:auto}
+.p-logo-txt{font-size:10px;line-height:1.45;letter-spacing:.06em}
+.p-nav{display:flex;gap:0 26px;font-size:14px}
+.p-nav a{padding:8px 0}
+.p-nav a[aria-current="page"]{color:var(--hover)}
+.p-main{padding:72px var(--pad) 0;flex:1 0 auto}
+.p-ft{padding:120px var(--pad) 48px;font-size:11px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
+
+/* motion */
+.p-fi{animation:p-fi 1.2s ease both}
+@keyframes p-fi{from{opacity:0}to{opacity:1}}
+.p-js .p-rv{transition:opacity 1.4s ease}
+.p-js .p-rv:not(.in){opacity:0}
+
+/* work grid */
+.p-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.p-th{display:block;aspect-ratio:326/225;overflow:hidden;background:#E6EBED}
+.p-th img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .5s ease}
+.p-th:hover img{opacity:.72}
+
+/* project page */
+.p-work{max-width:1100px;margin:24px auto 0;display:flex;flex-direction:column;gap:120px}
+.p-work img{display:block;margin:0 auto;width:100%;height:auto}
+.p-work .w-lead img{width:auto;max-width:100%;max-height:86vh}
+.p-work .w-portrait img{width:min(100%,560px)}
+.p-work .w-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}
+.p-work figure{margin:0}
+.p-work figcaption{margin-top:14px;text-align:center;font-size:11px}
+.p-info{max-width:1100px;margin:160px auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px 72px;border-top:1px solid var(--rule);padding-top:40px}
+.p-info h1{margin:0;font-size:15px;font-weight:500;letter-spacing:.1em}
+.p-meta{margin:16px 0 0;font-size:12px;line-height:2.1}
+.p-meta div,.p-credits div{display:flex;gap:8px}
+.p-meta dd,.p-credits dd{margin:0}
+.p-credits{margin:28px 0 0;font-size:12px;line-height:2.1}
+.p-text{font-family:var(--tc);font-size:13px;line-height:2.3}
+.p-text h2{margin:0 0 8px;font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.14em}
+.p-text .b{margin-bottom:36px}
+.p-text p{margin:0 0 14px}
+.p-text .en{font-family:var(--sans);font-size:12px;line-height:2.1;opacity:.85}
+.p-pager{max-width:1100px;margin:120px auto 0;display:flex;justify-content:space-between;gap:24px;font-size:13px}
+.p-pager a{padding:8px 0}
+
+/* two-column text pages (about / contact) */
+.p-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.p-col{border-top:1px solid var(--rule);padding-top:40px}
+.p-lbl{margin:0;font-size:12px;letter-spacing:.14em}
+.p-bio{margin-top:40px;max-width:520px;font-family:var(--tc);font-size:13px;line-height:2.3;display:flex;flex-direction:column;gap:22px}
+.p-bio p{margin:0}
+.p-side{display:flex;flex-direction:column;gap:48px;font-size:12px;line-height:2.1}
+.p-list{margin:14px 0 0;padding:0;list-style:none;font-family:var(--tc)}
+.p-list li{display:flex;flex-wrap:wrap;gap:0 20px;padding:3px 0}
+.p-list .y{flex:0 0 44px;font-family:var(--sans)}
+.p-list .c{flex:0 0 130px;font-family:var(--sans);font-size:11px}
+.p-list .t{flex:1 1 240px;min-width:0}
+.p-end{margin-top:72px;border-top:1px solid var(--rule)}
+
+/* contact */
+.p-contact{text-align:center}
+.p-contact section{border-top:1px solid var(--rule);padding:48px 0 44px}
+.p-contact section:last-child{border-bottom:1px solid var(--rule)}
+.p-contact h2{margin:0;font-size:14px;font-weight:400;letter-spacing:.14em}
+.p-contact .tc{font-family:var(--tc)}
+.p-box{display:inline-block;margin-top:36px;border:2px solid #1D4FC4;padding:11px 26px;font-size:11px;letter-spacing:.1em;color:#1D4FC4;transition:background-color .3s,color .3s}
+.p-box:hover{background:#1D4FC4;color:var(--bg)}
+.p-mail{font-size:14px;font-style:italic}
+
+@media (max-width:900px){.p-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.p-info{grid-template-columns:1fr}}
+@media (max-width:760px){.p-two{grid-template-columns:1fr;gap:56px}.p-work{gap:64px}.p-work .w-pair{grid-template-columns:1fr;gap:64px}.p-hd{padding-top:32px}.p-main{padding-top:48px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
