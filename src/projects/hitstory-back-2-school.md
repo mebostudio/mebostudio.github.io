@@ -2,7 +2,7 @@
 title: "HITSTORY: Back 2 School"
 category: "Poster"
 cover: "/assets/images/projects/hitstory-back-2-school.jpg"
-order: 6
+order: 11
 hero: "/assets/images/projects/hitstory-back-2-school/01.jpg"
 gallery:
   - image: "/assets/images/projects/hitstory-back-2-school/02.jpg"
