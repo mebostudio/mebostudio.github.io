@@ -1,106 +1,58 @@
 ---
-layout: layouts/base.njk
+layout: layouts/portfolio.njk
 ---
-{%- set disc = disciplines | split(",") -%}
-{%- if not disc.length and category %}{% set disc = [category] %}{% endif -%}
 {%- set roleText = role or disciplines -%}
-{%- set meta = [["CLIENT", client], ["YEAR", year], ["ROLE", roleText], ["CATEGORY", category]] -%}
-<!-- TITLE -->
-<section style="max-width: 1440px; margin: 0 auto; padding: 96px clamp(20px, 4vw, 56px) 56px">
-<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-end">
-<div class="ld" style="flex: 1 1 240px; font-size: 11px; letter-spacing: 0.16em; color: #5F7C88">PROJECTS</div>
-<div style="flex: 3 1 560px; min-width: 0">
-<h1 class="ld d1" style="margin: 0; font-size: clamp(40px, 5vw, 72px); font-weight: 300; letter-spacing: 0.04em; line-height: 1.1">{{ title }}</h1>
-<dl class="ld d2 m-meta" style="margin: 32px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 32px; border-top: 1px solid #CFE2EA; padding-top: 16px">
-{%- for m in meta %}{% if m[1] %}
-<div><dt style="font-size: 10px; letter-spacing: 0.16em; color: #5F7C88">{{ m[0] }}</dt><dd style="margin: 4px 0 0; font-size: 13px; letter-spacing: 0.04em">{{ m[1] }}</dd></div>
-{%- endif %}{% endfor %}
-</dl>
+{%- set meta = [["Client", client], ["Year", year], ["Role", roleText], ["Category", category]] -%}
+{%- set blocks = [
+  ["BRIEF / CONTEXT", brief or overview, brief_en or overview_en],
+  ["PERSPECTIVE / IDEA", perspective or approach, perspective_en or approach_en],
+  ["CREATIVE DIRECTION", direction, direction_en],
+  ["OUTCOME", outcome, outcome_en]
+] -%}
+<div class="p-work">
+{%- set lead = hero or cover %}
+{%- if lead %}
+<div class="w-lead p-fi"><img src="{{ lead }}" alt="{{ title }}" decoding="async"></div>
+{%- endif %}
+{%- for r in gallery | galleryRows %}
+{%- if r.type == "pair" %}
+<div class="w-pair p-rv">
+{%- for g in r.items %}<figure><img src="{{ g.image }}" alt="{{ g.caption or title }}" loading="lazy" decoding="async">{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>{% endfor %}
 </div>
+{%- else %}
+{%- set g = r.items[0] %}
+<figure class="w-{{ r.type }} p-rv"><img src="{{ g.image }}" alt="{{ g.caption or title }}" loading="lazy" decoding="async">{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>
+{%- endif %}
+{%- endfor %}
+</div>
+
+<section class="p-info p-rv" aria-label="作品資訊">
+<div>
+<h1>{{ title }}</h1>
+<dl class="p-meta">
+{%- for m in meta %}{% if m[1] %}<div><dt>{{ m[0] }} :</dt><dd>{{ m[1] }}</dd></div>{% endif %}{% endfor %}
+</dl>
+{%- if credits and credits.length %}
+<dl class="p-credits">
+{%- for c in credits %}<div><dt>{{ c.role }} :</dt><dd>{{ c.name }}</dd></div>{% endfor %}
+</dl>
+{%- endif %}
+</div>
+<div class="p-text">
+{%- for bl in blocks %}{% if (bl[1] and bl[1] | trim) or (bl[2] and bl[2] | trim) %}
+<div class="b">
+<h2>{{ bl[0] }}</h2>
+{%- if bl[1] %}{% for para in bl[1] | paras %}<p>{{ para }}</p>{% endfor %}{% endif %}
+{%- if bl[2] %}<div class="en" lang="en">{% for para in bl[2] | paras %}<p>{{ para }}</p>{% endfor %}</div>{% endif %}
+</div>
+{%- endif %}{% endfor %}
+{%- if content | trim %}<div class="b">{{ content | safe }}</div>{% endif %}
 </div>
 </section>
 
-<div class="m-project" style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px) 120px; display: flex; flex-direction: column; gap: 40px">
-{%- if hero %}
-<div class="m-hero" style="overflow: hidden"><img src="{{ hero }}" alt="{{ title }}" decoding="async" style="width: 100%; aspect-ratio: 1400 / 788; object-fit: cover; display: block; background: #E3F1F8"></div>
-{%- elif cover %}
-<div class="m-hero-cover" style="display: flex; justify-content: center"><img src="{{ cover }}" alt="{{ title }}" decoding="async" style="width: auto; max-width: 100%; max-height: 90vh; display: block; background: #E3F1F8"></div>
-{%- endif %}
-
-{%- set blocks = [
-  ["01", "BRIEF / CONTEXT", "背景", brief or overview, brief_en or overview_en],
-  ["02", "PERSPECTIVE / IDEA", "觀點", perspective or approach, perspective_en or approach_en],
-  ["03", "CREATIVE DIRECTION", "創意方向", direction, direction_en],
-  ["04", "OUTCOME", "成果", outcome, outcome_en]
-] -%}
-{%- set filled = blocks | filledBlocks -%}
-{%- if filled.length %}
-{%- set bilingual = filled | hasBoth -%}
-<div class="m-case-wrap">
-{%- if bilingual %}
-<div class="m-langsw" role="group" aria-label="語言 Language"><button type="button" data-setlang="zh">中文</button><span aria-hidden="true">/</span><button type="button" data-setlang="en">EN</button></div>
-{%- endif %}
-<div class="m-case">
-{%- for bl in filled %}
-<div class="m-case-b">
-<div class="m-case-h"><span>{{ bl[0] }}</span><span>{{ bl[1] }}</span><span class="m-zh-only">{{ bl[2] }}</span></div>
-{%- if bl[3] and bl[4] %}
-<div class="m-lang" lang="zh-Hant" data-lang="zh">{% for para in bl[3] | paras %}<p>{{ para | nl2br | safe }}</p>{% endfor %}</div>
-<div class="m-lang" lang="en" data-lang="en">{% for para in bl[4] | paras %}<p>{{ para | nl2br | safe }}</p>{% endfor %}</div>
-{%- else %}
-<div>{% for para in (bl[3] or bl[4]) | paras %}<p>{{ para | nl2br | safe }}</p>{% endfor %}</div>
-{%- endif %}
-</div>
-{%- endfor %}
-</div>
-</div>
-{%- endif %}
-{%- if content | trim %}
-<div class="m-body m-article m-pbody">{{ content | safe }}</div>
-{%- endif %}
-
-{%- if gallery and gallery.length %}
-<div class="m-gallery">
-{%- for g in gallery %}
-{%- if g.size == "portrait" %}
-<figure class="g-portrait"><div><img src="{{ g.image }}" alt="{{ g.caption or title }}" loading="lazy" decoding="async"></div>{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>
-{%- else %}
-<figure class="g-{{ g.size or 'wide' }}"><img src="{{ g.image }}" alt="{{ g.caption or title }}" loading="lazy" decoding="async">{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>
-{%- endif %}
-{%- endfor %}
-</div>
-{%- endif %}
-
-{%- if credits and credits.length %}
-<div class="m-txt m-credits"><h2>CREDITS</h2>
-<dl style="margin: 0">
-{%- for c in credits %}
-<div style="display: flex; flex-wrap: wrap; gap: 0 40px; padding: 10px 0; border-bottom: 1px solid #E0EDF2; font-size: 13px"><dt style="flex: 0 0 200px; color: #4E6B78; letter-spacing: 0.08em">{{ c.role }}</dt><dd style="margin: 0">{{ c.name }}</dd></div>
-{%- endfor %}
-</dl>
-</div>
-{%- endif %}
-</div>
-
-<!-- PAGER -->
 {%- set nb = collections.projects | neighbors(page.url) %}
-<nav aria-label="專案切換" style="border-top: 1px solid #CFE2EA">
-<div style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr))">
-{%- if nb.prev %}
-<a class="m-pg" href="{{ nb.prev.url }}" style="text-decoration: none; padding: 40px 0; display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 11px; color: #5F7C88; letter-spacing: 0.14em">← PREV</span>
-<span style="font-size: 15px; letter-spacing: 0.06em">{{ nb.prev.data.title }}</span>
-</a>
-{%- else %}<span></span>{% endif %}
-<a class="m-pg" href="/#projects" style="text-decoration: none; padding: 40px 0; display: flex; flex-direction: column; gap: 6px; align-items: center">
-<span style="font-size: 11px; color: #5F7C88; letter-spacing: 0.14em">INDEX</span>
-<span style="font-size: 15px; letter-spacing: 0.06em">All Projects</span>
-</a>
-{%- if nb.next %}
-<a class="m-pg" href="{{ nb.next.url }}" style="text-decoration: none; padding: 40px 0; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; text-align: right">
-<span style="font-size: 11px; color: #5F7C88; letter-spacing: 0.14em">NEXT →</span>
-<span style="font-size: 15px; letter-spacing: 0.06em">{{ nb.next.data.title }}</span>
-</a>
-{%- endif %}
-</div>
+<nav class="p-pager" aria-label="作品切換">
+{%- if nb.prev %}<a href="{{ nb.prev.url }}">← Prev</a>{% else %}<span></span>{% endif %}
+<a href="/">TOP</a>
+{%- if nb.next %}<a href="{{ nb.next.url }}">Next →</a>{% else %}<span></span>{% endif %}
 </nav>
