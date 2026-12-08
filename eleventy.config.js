@@ -55,6 +55,21 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("paras", (s) => String(s || "").split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean));
   eleventyConfig.addFilter("filledBlocks", (bs) => (bs || []).filter((b) => (b[3] && String(b[3]).trim()) || (b[4] && String(b[4]).trim())));
   eleventyConfig.addFilter("hasBoth", (bs) => (bs || []).some((b) => b[3] && b[4]));
+  // Group consecutive "half" gallery images into pairs for the portfolio layout
+  eleventyConfig.addFilter("galleryRows", (items) => {
+    const rows = []; let held = null;
+    for (const g of items || []) {
+      if (!g || !g.image) continue;
+      if (g.size === "half") {
+        if (held) { rows.push({ type: "pair", items: [held, g] }); held = null; } else held = g;
+      } else {
+        if (held) { rows.push({ type: "portrait", items: [held] }); held = null; }
+        rows.push({ type: g.size === "portrait" ? "portrait" : "wide", items: [g] });
+      }
+    }
+    if (held) rows.push({ type: "portrait", items: [held] });
+    return rows;
+  });
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
 
   return {
