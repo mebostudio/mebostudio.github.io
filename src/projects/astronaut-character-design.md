@@ -2,7 +2,7 @@
 title: "Astronaut Character Design"
 category: "Character"
 cover: "/assets/images/projects/astronaut-character-design.jpg"
-order: 20
+order: 22
 hero: "/assets/images/projects/astronaut-character-design/01.jpg"
 gallery:
   - image: "/assets/images/projects/astronaut-character-design/02.jpg"
