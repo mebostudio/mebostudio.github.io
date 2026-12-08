@@ -2,6 +2,7 @@
 title: "One-man show"
 category: "Show Packaging"
 cover: "/assets/images/projects/one-man-show/01.jpg"
+thumb: "/assets/images/projects/thumbs/one-man-show.jpg"
 order: 23
 hero: "/assets/images/projects/one-man-show/01.jpg"
 gallery:

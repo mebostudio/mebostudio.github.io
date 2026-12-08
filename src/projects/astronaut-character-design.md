@@ -1,5 +1,7 @@
 ---
 title: "Astronaut Character Design"
+draft: true
+permalink: false
 category: "Character"
 cover: "/assets/images/projects/astronaut-character-design.jpg"
 order: 22
