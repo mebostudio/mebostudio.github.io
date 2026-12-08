@@ -5,7 +5,7 @@ category: "Key Visual"
 year: "2026"
 cover: "/assets/images/projects/wemo-come-mom.jpg"
 thumb: "/assets/images/projects/thumbs/wemo-come-mom.jpg"
-order: 4
+order: 1
 hero: "/assets/images/projects/wemo-come-mom/01.jpg"
 gallery:
   - image: "/assets/images/projects/wemo-come-mom/02.jpg"

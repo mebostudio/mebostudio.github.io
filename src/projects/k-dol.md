@@ -2,7 +2,8 @@
 title: "K-DOL"
 category: "Poster"
 cover: "/assets/images/projects/k-dol.jpg"
-order: 15
+thumb: "/assets/images/projects/thumbs/k-dol.jpg"
+order: 8
 hero: "/assets/images/projects/k-dol/01.jpg"
 gallery:
   - image: "/assets/images/projects/k-dol/02.jpg"

@@ -3,7 +3,8 @@ title: "OLAY：Unspoken Words"
 client: "OLAY"
 category: "Key Visual"
 cover: "/assets/images/projects/olay-unspoken-words.jpg"
-order: 9
+thumb: "/assets/images/projects/thumbs/olay-unspoken-words.jpg"
+order: 5
 hero: "/assets/images/projects/olay-unspoken-words/01.jpg"
 gallery:
   - image: "/assets/images/projects/olay-unspoken-words/02.jpg"
