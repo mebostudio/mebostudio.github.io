@@ -1,7 +1,48 @@
 ---
-layout: layouts/base.njk
-title: About 關於美泊
-view: about
+layout: layouts/portfolio.njk
+title: About
 permalink: /about/
 ---
-{% include "partials/about-body.njk" %}
+{%- macro row(e) -%}
+{%- set ext = e.link and (e.link.startsWith("http")) -%}
+<li><span class="y">{{ e.year }}</span>{% if e.role %}<span class="c">{{ e.role }}</span>{% endif %}<span class="t">{% if e.link %}<a href="{{ e.link }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ e.text }} {{ "↗" if ext else "→" }}</a>{% else %}{{ e.text }}{% endif %}</span></li>
+{%- endmacro -%}
+<h1 class="sr">About</h1>
+<div class="p-two">
+<section class="p-col p-fi">
+<p style="margin: 0; font-size: 15px">{{ about.founder_name }}</p>
+<p style="margin: 6px 0 0; font-size: 12px; letter-spacing: 0.14em">{{ about.founder_role | upper }}</p>
+<div class="p-bio">
+{%- for t in about.founder_text %}<p>{{ t }}</p>{% endfor %}
+</div>
+</section>
+<section class="p-col p-side p-fi" style="animation-delay: .15s">
+{%- if about.cofounded and about.cofounded.length %}
+<div>
+<p class="p-lbl">CO-FOUNDER</p>
+<div style="margin-top: 14px; display: flex; flex-direction: column; gap: 14px">
+{%- for c in about.cofounded %}
+<div>{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.name }} ↗</a>{% else %}{{ c.name }}{% endif %}<br><span>{{ c.desc }}</span></div>
+{%- endfor %}
+</div>
+</div>
+{%- endif %}
+<div style="display: flex; flex-wrap: wrap; gap: 32px 72px">
+<div><p class="p-lbl">EMAIL</p><a href="mailto:{{ settings.email }}" style="display: inline-block; margin-top: 8px">{{ settings.email }}</a></div>
+<div><p class="p-lbl">INSTAGRAM</p><a href="{{ settings.instagram_url }}" target="_blank" rel="noopener" style="display: inline-block; margin-top: 8px">{{ settings.instagram_handle }} ↗</a></div>
+</div>
+{%- if about.experience and about.experience.length %}
+<div>
+<p class="p-lbl">SELECTED EXPERIENCE</p>
+<ul class="p-list">{% for e in about.experience %}{{ row(e) }}{% endfor %}</ul>
+</div>
+{%- endif %}
+{%- if about.talks and about.talks.length %}
+<div>
+<p class="p-lbl">TALKS / EDUCATION</p>
+<ul class="p-list">{% for e in about.talks %}{{ row({year: e.year, role: "", text: e.text, link: e.link}) }}{% endfor %}</ul>
+</div>
+{%- endif %}
+</section>
+</div>
+<div class="p-end"></div>
