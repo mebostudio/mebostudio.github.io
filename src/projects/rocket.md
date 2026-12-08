@@ -2,6 +2,7 @@
 title: "ROCKET"
 category: "Key Visual"
 cover: "/assets/images/projects/rocket.jpg"
+thumb: "/assets/images/projects/thumbs/rocket.jpg"
 order: 16
 role: "Chinese Language Genre Film, Key Visual"
 hero: "/assets/images/projects/rocket/01.jpg"

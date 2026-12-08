@@ -2,6 +2,7 @@
 title: "Music Maker"
 category: "Key Visual"
 cover: "/assets/images/projects/music-maker.jpg"
+thumb: "/assets/images/projects/thumbs/music-maker.jpg"
 order: 15
 hero: "/assets/images/projects/music-maker/01.jpg"
 gallery:
