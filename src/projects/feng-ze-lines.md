@@ -3,7 +3,8 @@ title: "Feng Ze：Lines"
 client: "邱鋒澤"
 category: "Art Direction"
 cover: "/assets/images/projects/feng-ze-lines.jpg"
-order: 1
+thumb: "/assets/images/projects/thumbs/feng-ze-lines.jpg"
+order: 2
 year: "2025"
 role: "Creative Direction, Art Direction"
 hero: "/assets/images/projects/lines-01.jpg"

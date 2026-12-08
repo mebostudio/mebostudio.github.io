@@ -2,7 +2,7 @@
 title: "Plum Blossom Bloom"
 category: "Poster"
 cover: "/assets/images/projects/plum-blossom-bloom.jpg"
-order: 15
+order: 16
 gallery:
   - image: "/assets/images/projects/plum-blossom-bloom/01.jpg"
     size: "half"
