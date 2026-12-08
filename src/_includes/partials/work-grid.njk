@@ -1,0 +1,9 @@
+<h1 class="sr">Work</h1>
+<div class="p-grid">
+{%- for p in collections.projects %}
+{%- set th = p.data.thumb or p.data.hero or p.data.cover %}
+<a class="p-th p-fi" href="{{ p.url }}" title="{{ p.data.title }}" style="animation-delay: {{ (loop.index0 * 0.05) | round(2) }}s">
+{%- if th %}<img src="{{ th }}" alt="{{ p.data.title }}" loading="{{ 'eager' if loop.index <= 8 else 'lazy' }}" decoding="async">{% endif %}
+</a>
+{%- endfor %}
+</div>
