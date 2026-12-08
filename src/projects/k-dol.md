@@ -3,7 +3,7 @@ title: "K-DOL"
 category: "Poster"
 cover: "/assets/images/projects/k-dol.jpg"
 thumb: "/assets/images/projects/thumbs/k-dol.jpg"
-order: 18
+order: 6
 hero: "/assets/images/projects/k-dol/01.jpg"
 gallery:
   - image: "/assets/images/projects/k-dol/02.jpg"

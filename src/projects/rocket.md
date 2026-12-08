@@ -3,7 +3,7 @@ title: "ROCKET"
 category: "Key Visual"
 cover: "/assets/images/projects/rocket.jpg"
 thumb: "/assets/images/projects/thumbs/rocket.jpg"
-order: 16
+order: 12
 role: "Chinese Language Genre Film, Key Visual"
 hero: "/assets/images/projects/rocket/01.jpg"
 brief: "連結亞洲三大影視市場，ROCKET 與韓國、泰國、印尼合作開發類型電影劇本，結合各國製作公司對市場的經驗，把台灣的原創內容帶到國際觀眾與市場面前。"

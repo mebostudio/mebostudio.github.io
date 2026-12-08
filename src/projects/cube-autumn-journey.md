@@ -5,6 +5,6 @@ category: "AI Art Design"
 year: "2026"
 cover: "/assets/images/projects/cube-autumn-journey.jpg"
 thumb: "/assets/images/projects/thumbs/cube-autumn-journey.jpg"
-order: 8
+order: 16
 hero: "/assets/images/projects/cube-autumn-journey/01.jpg"
 ---
