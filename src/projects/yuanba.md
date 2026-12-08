@@ -2,6 +2,7 @@
 title: "Yuanba"
 category: "Brand Identity"
 cover: "/assets/images/projects/yuanba.jpg"
+thumb: "/assets/images/projects/thumbs/yuanba.jpg"
 order: 11
 hero: "/assets/images/projects/yuanba/01.jpg"
 gallery:

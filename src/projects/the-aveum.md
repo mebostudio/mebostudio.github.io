@@ -3,6 +3,7 @@ title: "The Aveum"
 client: "台星玻璃 Taixing Glass"
 category: "Brand Identity"
 cover: "/assets/images/projects/the-aveum.jpg"
+thumb: "/assets/images/projects/thumbs/the-aveum.jpg"
 order: 9
 hero: "/assets/images/projects/the-aveum/01.jpg"
 brief: "台星玻璃創立於 1963 年，專注於高硼矽玻璃的研發與製造。\n\n品牌名稱 Aveum 源自拉丁文，意思是「永恆的歲月」。名字帶著古典的韻味，也想傳達一種不受時間影響、歷久彌新的質感。"
