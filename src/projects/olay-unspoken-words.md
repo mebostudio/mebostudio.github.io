@@ -4,7 +4,7 @@ client: "OLAY"
 category: "Key Visual"
 cover: "/assets/images/projects/olay-unspoken-words.jpg"
 thumb: "/assets/images/projects/thumbs/olay-unspoken-words.jpg"
-order: 8
+order: 7
 hero: "/assets/images/projects/olay-unspoken-words/01.jpg"
 gallery:
   - image: "/assets/images/projects/olay-unspoken-words/02.jpg"
