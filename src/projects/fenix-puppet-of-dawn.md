@@ -5,6 +5,6 @@ category: "Design"
 year: "2026"
 cover: "/assets/images/projects/fenix-puppet-of-dawn.jpg"
 thumb: "/assets/images/projects/thumbs/fenix-puppet-of-dawn.jpg"
-order: 8
+order: 6
 hero: "/assets/images/projects/fenix-puppet-of-dawn/01.jpg"
 ---

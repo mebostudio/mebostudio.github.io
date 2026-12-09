@@ -5,6 +5,6 @@ category: "AI Art Design"
 year: "2026"
 cover: "/assets/images/projects/cube-japan-again.jpg"
 thumb: "/assets/images/projects/thumbs/cube-japan-again.jpg"
-order: 5
+order: 7
 hero: "/assets/images/projects/cube-japan-again/01.jpg"
 ---
