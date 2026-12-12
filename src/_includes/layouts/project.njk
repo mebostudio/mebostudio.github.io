@@ -9,13 +9,13 @@ layout: layouts/portfolio.njk
   ["CREATIVE DIRECTION", direction, direction_en],
   ["OUTCOME", outcome, outcome_en]
 ] -%}
-<div class="p-work{% if stack %} is-stack{% endif %}">
-{%- if youtube %}
-<div class="w-video p-fi"><iframe src="https://www.youtube-nocookie.com/embed/{{ youtube }}?rel=0" title="{{ title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-{%- endif %}
+<div class="p-work{% if stack %} is-stack{% endif %}{% if narrow %} is-narrow{% endif %}">
 {%- set lead = hero or cover %}
 {%- if lead %}
 <div class="w-lead p-fi"><img src="{{ lead }}" alt="{{ title }}" decoding="async"></div>
+{%- endif %}
+{%- if youtube %}
+<div class="w-video p-fi"><iframe src="https://www.youtube-nocookie.com/embed/{{ youtube }}?rel=0" title="{{ title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 {%- endif %}
 {%- for r in gallery | galleryRows %}
 {%- if r.type == "pair" %}
