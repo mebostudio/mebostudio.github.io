@@ -8,8 +8,8 @@ thumb: "/assets/images/projects/thumbs/wemo-come-mom.jpg"
 order: 1
 hero: "/assets/images/projects/wemo-come-mom/01.jpg"
 gallery:
-  - image: "/assets/images/projects/wemo-come-mom/02.jpg"
-    size: "half"
   - image: "/assets/images/projects/wemo-come-mom/03.jpg"
-    size: "half"
+    size: "full"
+  - image: "/assets/images/projects/wemo-come-mom/02.jpg"
+    size: "full"
 ---
