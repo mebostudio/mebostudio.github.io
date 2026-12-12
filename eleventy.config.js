@@ -64,7 +64,7 @@ export default function (eleventyConfig) {
         if (held) { rows.push({ type: "pair", items: [held, g] }); held = null; } else held = g;
       } else {
         if (held) { rows.push({ type: "portrait", items: [held] }); held = null; }
-        rows.push({ type: g.size === "portrait" ? "portrait" : "wide", items: [g] });
+        rows.push({ type: g.size === "portrait" ? "portrait" : g.size === "full" ? "lead" : "wide", items: [g] });
       }
     }
     if (held) rows.push({ type: "portrait", items: [held] });
