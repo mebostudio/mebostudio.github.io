@@ -24,7 +24,7 @@ layout: layouts/portfolio.njk
 </div>
 {%- else %}
 {%- set g = r.items[0] %}
-<figure class="w-{{ r.type }} p-rv"><img src="{{ g.image }}" alt="{{ g.caption or title }}" loading="lazy" decoding="async">{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>
+<figure class="w-{{ r.type }} p-rv">{% if g.image.endsWith(".mp4") %}<video src="{{ g.image }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ g.caption or title }}"></video>{% else %}<img src="{{ g.image }}" alt="{{ g.caption or title }}" loading="lazy" decoding="async">{% endif %}{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>
 {%- endif %}
 {%- endfor %}
 </div>
