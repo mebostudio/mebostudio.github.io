@@ -6,7 +6,7 @@ cover: "/assets/images/projects/feng-ze-lines.jpg"
 thumb: "/assets/images/projects/thumbs/feng-ze-lines.jpg"
 order: 2
 stack: true
-narrow: true
+uniform: true
 year: "2025"
 role: "Creative Direction, Art Direction"
 hero: "/assets/images/projects/feng-ze-lines/01.jpg"
