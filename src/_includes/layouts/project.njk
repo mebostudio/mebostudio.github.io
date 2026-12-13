@@ -9,7 +9,7 @@ layout: layouts/portfolio.njk
   ["CREATIVE DIRECTION", direction, direction_en],
   ["OUTCOME", outcome, outcome_en]
 ] -%}
-<div class="p-work{% if stack %} is-stack{% endif %}{% if narrow %} is-narrow{% endif %}">
+<div class="p-work{% if stack %} is-stack{% endif %}{% if narrow %} is-narrow{% endif %}{% if uniform %} is-uniform{% endif %}">
 {%- if youtube %}
 <div class="w-video p-fi"><iframe src="https://www.youtube-nocookie.com/embed/{{ youtube }}?rel=0" title="{{ title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 {%- endif %}
