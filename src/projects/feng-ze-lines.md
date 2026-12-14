@@ -10,8 +10,8 @@ uniform: true
 year: "2025"
 role: "Creative Direction, Art Direction"
 hero: "/assets/images/projects/feng-ze-lines/01.jpg"
-brief: "邱鋒澤專輯《lines》的創意導演與視覺統籌。"
-brief_en: "Creative direction and visual coordination for Feng Ze’s album “lines”."
+brief: "邱鋒澤專輯《Lines》以「打破常規，在平凡中找出不平凡」為核心概念。將人生比喻為一場馬拉松，Lines 不僅象徵起跑線與終點線，也代表一條條交織的人生跑道，傳遞活在當下、享受過程，走出屬於自己的人生軌跡的精神。\n\n本次擔任創意導演與視覺統籌，負責整張專輯的平面視覺概念、創意發想及拍攝規劃。以「跑道 × 線 × 荒誕美感」為視覺主軸，將專輯中的八首歌曲化為八條獨立賽道，運用音源線、曬衣線、電話線等日常物件貫穿畫面，結合黑色幽默與荒誕場景，構築充滿衝突與張力的視覺敘事。\n\n視覺風格融合 Grunge 的粗糙質地與 1970 年代 Retro Hippie 的繽紛色彩，在瓦解與重構之間，呈現垃圾搖滾與彩色自由的對比，在不協調中尋找屬於自己的節奏與快樂。"
+brief_en: "Feng Ze’s album Lines explores the idea of breaking conventions and finding the extraordinary in the ordinary. Using a marathon as a metaphor for life, Lines represents not only starting and finishing lines but also the intertwined paths we take, embracing the present, enjoying the journey, and finding our own direction in life.\n\nAs Creative Director and Visual Coordinator, I was responsible for developing the album’s overall visual concept, creative direction, and photoshoot planning. Built around three core elements — running tracks, lines, and absurdist aesthetics — the eight tracks on the album were reimagined as eight individual running lanes. Everyday objects such as audio cables, clotheslines, and telephone cords connect the compositions, while dark humor and surreal scenarios create a visually unconventional narrative.\n\nThe visual language combines raw grunge textures with the vibrant colors of 1970s retro hippie aesthetics. Through the contrast between gritty rock culture and colorful freedom, the imagery explores the joy of finding one’s own rhythm within imperfection and imbalance."
 gallery:
   - image: "/assets/images/projects/feng-ze-lines/02.jpg"
     size: "full"
