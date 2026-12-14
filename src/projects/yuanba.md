@@ -4,6 +4,8 @@ category: "Brand Identity"
 cover: "/assets/images/projects/yuanba.jpg"
 thumb: "/assets/images/projects/thumbs/yuanba.jpg"
 order: 13
+brief: "Yuanba 圓霸為台灣美甲品牌，本次專案由 Ee Branding Studio 負責製作，參與品牌標誌及中英文標準字設計，將美甲產業的材質特性轉化為品牌的視覺語言。\n\n品牌標誌以中文字「圓」為核心，將指甲與指甲相互觸碰的意象融入圓形結構，並透過有機線條呈現指甲油流動時的液態質感。中英文標準字則以指甲油塗抹時的拉絲質地為靈感，在筆畫的收筆與轉折處加入細微延伸，使字形呈現柔和且富有張力的姿態。\n\n透過筆畫比例、留白節奏與流動感的控制，在精緻與自然之間取得平衡，建立兼具辨識度與細膩質感的品牌識別。"
+brief_en: "Yuanba is a Taiwanese nail beauty brand. Produced by Ee Branding Studio, the project involved brand symbol design and Chinese and English logotype development, translating the material qualities of nail polish into a distinctive visual language.\n\nThe brand symbol is centered around the Chinese character 圓 (circle), incorporating the imagery of two fingernails touching within a circular composition. Organic lines evoke the fluid texture of nail polish, while the Chinese and English logotypes draw inspiration from its stretching consistency. Subtle extensions at stroke endings and transitions create a sense of softness and tension.\n\nThrough carefully considered stroke proportions, negative space, and fluidity, the visual identity strikes a balance between refinement and natural expression, maintaining both clarity and a delicate aesthetic."
 hero: "/assets/images/projects/yuanba/01.jpg"
 gallery:
   - image: "/assets/images/projects/yuanba/02.jpg"
@@ -30,4 +32,7 @@ gallery:
     size: "wide"
   - image: "/assets/images/projects/yuanba/13.jpg"
     size: "wide"
+credits:
+  - role: "Production Company"
+    name: "Ee Branding Studio"
 ---
