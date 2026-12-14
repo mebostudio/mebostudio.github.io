@@ -14,8 +14,4 @@ gallery:
     size: "wide"
   - image: "/assets/images/projects/music-maker/04.jpg"
     size: "wide"
-  - image: "/assets/images/projects/music-maker/05.jpg"
-    size: "half"
-  - image: "/assets/images/projects/music-maker/06.jpg"
-    size: "half"
 ---
