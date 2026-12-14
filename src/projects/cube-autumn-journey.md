@@ -25,4 +25,7 @@ gallery:
     size: "wide"
   - image: "/assets/images/projects/cube-autumn-journey/a08.jpg"
     size: "wide"
+credits:
+  - role: "Production Company"
+    name: "YAGA STUDIO"
 ---

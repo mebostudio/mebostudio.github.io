@@ -21,4 +21,7 @@ gallery:
     size: "wide"
   - image: "/assets/images/projects/cube-japan-again/a01.jpg"
     size: "wide"
+credits:
+  - role: "Production Company"
+    name: "YAGA STUDIO"
 ---
