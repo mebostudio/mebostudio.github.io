@@ -15,4 +15,7 @@ gallery:
     size: "full"
   - image: "/assets/images/projects/black-tide-island/p05.jpg"
     size: "full"
+credits:
+  - role: "Production Company"
+    name: "GOPHOTO"
 ---

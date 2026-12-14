@@ -15,4 +15,7 @@ gallery:
     size: "full"
   - image: "/assets/images/projects/wemo-come-mom/02.jpg"
     size: "full"
+credits:
+  - role: "Production Company"
+    name: "GOPHOTO"
 ---

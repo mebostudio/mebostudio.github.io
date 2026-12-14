@@ -16,4 +16,7 @@ gallery:
     size: "full"
   - image: "/assets/images/projects/olay-unspoken-words/q05.jpg"
     size: "full"
+credits:
+  - role: "Production Company"
+    name: "GOPHOTO"
 ---

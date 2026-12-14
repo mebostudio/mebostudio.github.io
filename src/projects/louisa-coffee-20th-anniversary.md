@@ -12,4 +12,7 @@ brief_en: "Starting in Taiwan, Louisa Coffee has been part of the everyday rhyth
 gallery:
   - image: "/assets/images/projects/louisa-coffee-20th-anniversary/02.jpg"
     size: "portrait"
+credits:
+  - role: "Production Company"
+    name: "GOPHOTO"
 ---
