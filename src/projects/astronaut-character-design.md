@@ -4,7 +4,7 @@ draft: true
 permalink: false
 category: "Character"
 cover: "/assets/images/projects/astronaut-character-design.jpg"
-order: 22
+order: 99
 hero: "/assets/images/projects/astronaut-character-design/01.jpg"
 gallery:
   - image: "/assets/images/projects/astronaut-character-design/02.jpg"

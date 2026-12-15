@@ -4,7 +4,7 @@ client: "顏社 KAO!INC."
 category: "Logo & Character"
 cover: "/assets/images/projects/thumbs/walking-groove-awards.jpg"
 thumb: "/assets/images/projects/thumbs/walking-groove-awards.jpg"
-order: 24
+order: 22
 stack: true
 uniform: true
 brief: "《走音獎》是由台灣指標性嘻哈音樂廠牌顏社 KAO!INC. 舉辦的趣味競賽與派對活動。活動名稱源自台灣新媒體年度盛事「走鐘獎」（Walk Bell John Awards），巧妙融入嘻哈音樂中代表節奏與律動的「Groove」，以幽默的文字遊戲呼應活動精神。\n\n本次負責活動 Logo 與角色設計，將黑膠唱片擬人化，結合手持麥克風、誇張的表情與充滿律動感的走路姿態，將「Walking Groove」轉化為具象的視覺形象。以復古卡通插畫風格搭配厚重的標準字，呈現嘻哈文化中自由、幽默且充滿玩心的一面。"
